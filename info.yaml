@@ -3,7 +3,7 @@ project:
   title:        "Sensor de Temperatura I2C Pmod TMP2"      # Project title
   author:       "ITH Venados 3"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  ""      # One line description of what your project does
+  description:  "Controlador maestro I2C de 13 bits para sensor ADT7420 (Pmod TMP2) con conversion a grados Celsius/Fahrenheit y salida multiplexada para display de 7 segmentos"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     50000000       # Clock frequency in Hz (or 0 if not applicable)
 
